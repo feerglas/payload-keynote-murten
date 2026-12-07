@@ -15,11 +15,7 @@ src: ./pages/what.md
 ---
 
 ---
-src: ./pages/priorities.md
----
-
----
-src: ./pages/how.md
+src: ./pages/tooling.md
 ---
 
 ---
@@ -27,15 +23,11 @@ src: ./pages/payload.md
 ---
 
 ---
-src: ./pages/payload-implementation.md
+src: ./pages/implementation.md
 ---
 
 ---
-src: ./pages/infrastructure.md
----
-
----
-src: ./pages/tools.md
+src: ./pages/other-tools.md
 ---
 
 ---

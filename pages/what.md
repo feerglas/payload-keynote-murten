@@ -6,11 +6,11 @@ Frontend and Backend for SAGW & 29 Tenants
 > We: Marius Bleuer & Yves Tscherry aka Vorhall
 <div class="h-4"></div>
 
-> They: SAGW (Schweizerische Akademie der Geistes- und Sozialwissenschaften)
+> SAGW: Schweizerische Akademie der Geistes- und Sozialwissenschaften
 <div class="h-4"></div>
 
 - https://www.sagw.ch
-- Tenant Example: https://www.sagw.ch/de/sgbe
+- Tenant Example: https://www.sagw.ch/de/svaw
 - Source Code is public: https://github.com/ch-sagw/sagw
 - Timeline
   - Pitch: Feb 25

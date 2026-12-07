@@ -17,6 +17,12 @@
 .slidev-layout h1 {
   margin-bottom: 3rem;
 }
+
+.slidev-layout h1 + p,
+.slidev-layout h1 + h2 {
+  margin-top: 0;
+}
+
 .slidev-layout h2 {
   margin-bottom: 3rem;
 }

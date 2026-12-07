@@ -1,4 +1,4 @@
-# Other Tools
+# Other Tools / Services
 
 - Resend (email delivery)
 - Gumlet (Image/Video CDN)
@@ -19,7 +19,14 @@ class: bg-white
 
 ---
 layout: image
-image: /images/infrastructure-runtime.svg
+image: /images/infrastructure-visitors.svg
+backgroundSize: cover
+class: bg-white
+---
+
+---
+layout: image
+image: /images/infrastructure-editors.svg
 backgroundSize: cover
 class: bg-white
 ---

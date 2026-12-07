@@ -1,4 +1,4 @@
-# How did we build it?
+# Tooling
 
 Headless CMS in the Backend:
 > The CMS provides the content. The application owns the experience.
