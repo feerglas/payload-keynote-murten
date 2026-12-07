@@ -1,3 +1,11 @@
+.slidev-layout.cover-login {
+  gap: 3rem;
+}
+
+.slidev-layout.cover-login h1 {
+  margin-bottom: 0;
+}
+
 .slidev-layout h1 {
   margin-bottom: 3rem;
 }
