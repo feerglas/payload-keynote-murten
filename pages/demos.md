@@ -1,0 +1,33 @@
+# 8. Demos
+
+- Content authoring
+  - Create page
+  - Add content
+  - Preview draft
+  - Publish
+- Versioning
+- Events (teasers and overviews)
+- Caching
+- Translations & Localized UI
+- Multi-Tenancy
+- Access control
+  - 4 roles: super-admin, tenant-admin, magazine editor, translator
+- Document locking
+- Page Hierarchy
+- Testing
+- Assets Cleanup
+- On-Demand PDF generation
+- Custom RTE extensions
+  - Soft-Hyphen
+  - Non-Breaking space
+- Custom Admin Components
+  - Internal Link Chooser
+  - Breadcrumb preview
+  - Draft/Publish buttons
+  - Event-List filters
+  - Zenodo-Document chooser
+  - Color-Theme selector
+- Other customizations
+  - "Only allowed once" Blocks
+  - Auto-Slug generation
+  - Form Builder
