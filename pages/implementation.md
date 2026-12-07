@@ -10,5 +10,5 @@
 - Automatic Backup and restore mechanisms (DB and Blob)
 - Envs: Preview, Test, Prod
 - One-Click Releases, One-Click Rollbacks
-- Sentry for Error-Tracking
+- Sentry for Error-Tracking/-Monitoring
 - Many customizations and custom extensions
