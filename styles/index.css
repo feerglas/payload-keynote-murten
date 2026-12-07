@@ -2,6 +2,10 @@
   gap: 3rem;
 }
 
+.slidev-layout.cover-login img {
+  box-shadow: 0 18px 40px rgb(0 0 0 / 45%);
+}
+
 .slidev-layout.cover-login h1 {
   margin-bottom: 0;
 }
