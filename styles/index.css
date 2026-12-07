@@ -10,8 +10,23 @@
   content: attr(data-chapter) ". ";
 }
 
+/*
+ * Title spacing. These three rules belong together, keep all of them.
+ * The theme pulls whatever follows a title upwards (h1 + p: -0.5rem,
+ * h1 + h2: -1rem). Without the second rule that eats into the 3rem gap.
+ */
 .slidev-layout h1,
 .slidev-layout h2 {
+  margin-bottom: 3rem !important;
+}
+
+.slidev-layout h1 + *,
+.slidev-layout h2 + * {
+  margin-top: 0 !important;
+}
+
+/* A title with nothing below it (cover, section slides) stays centred. */
+.slidev-layout h1:last-child,
+.slidev-layout h2:last-child {
   margin-bottom: 0 !important;
-  padding-bottom: 3rem !important;
 }

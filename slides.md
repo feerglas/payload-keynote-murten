@@ -31,6 +31,10 @@ src: ./pages/other-tools.md
 ---
 
 ---
+src: ./pages/infrastructure.md
+---
+
+---
 src: ./pages/facts.md
 ---
 
