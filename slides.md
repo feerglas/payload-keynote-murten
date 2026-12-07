@@ -15,6 +15,10 @@ src: ./pages/what.md
 ---
 
 ---
+src: ./pages/priorities.md
+---
+
+---
 src: ./pages/how.md
 ---
 
