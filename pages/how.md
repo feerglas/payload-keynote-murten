@@ -3,7 +3,7 @@
 Headless CMS in the Backend:
 > The CMS provides the content. The application owns the experience.
 
-NextJs in the Frontend:
+Next.js in the Frontend:
 > A React framework that handles routing, server-side rendering and API endpoints.
 
 MongoDB:

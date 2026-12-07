@@ -27,14 +27,14 @@ class: text-center
   </div>
   <div>
     <div class="text-4xl font-700">495</div>
-    <div class="opacity-60"> BE Tests (1'441 Assertions)</div>
+    <div class="opacity-60">BE Tests (1'441 Assertions)</div>
   </div>
 </div>
 
 <div class="grid grid-cols-2 gap-10 text-center mb-12">
   <div>
     <div class="text-4xl font-700">110</div>
-    <div class="opacity-60">Releases since last 20 months</div>
+    <div class="opacity-60">Releases in the last 20 months</div>
   </div>
   <div>
     <div class="text-4xl font-700">800</div>
@@ -45,7 +45,7 @@ class: text-center
 <div class="grid grid-cols-2 gap-10 text-center">
   <div>
     <div class="text-4xl font-700">469</div>
-    <div class="opacity-60"> Pull Requests</div>
+    <div class="opacity-60">Pull Requests</div>
   </div>
   <div>
     <div class="text-4xl font-700">76</div>
