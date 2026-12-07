@@ -12,21 +12,21 @@
 
 ---
 layout: image
-image: /images/infrastructure-delivery.svg
+image: /images/infrastructure-delivery-simple.svg
 backgroundSize: cover
 class: bg-white
 ---
 
 ---
 layout: image
-image: /images/infrastructure-visitors.svg
+image: /images/infrastructure-visitors-simple.svg
 backgroundSize: cover
 class: bg-white
 ---
 
 ---
 layout: image
-image: /images/infrastructure-editors.svg
+image: /images/infrastructure-editors-simple.svg
 backgroundSize: cover
 class: bg-white
 ---

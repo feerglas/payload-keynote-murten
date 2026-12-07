@@ -6,23 +6,12 @@
   box-shadow: 0 18px 40px rgb(0 0 0 / 45%);
 }
 
-.slidev-layout.cover-login h1 {
-  margin-bottom: 0;
-}
-
 .slidev-layout h1[data-chapter]::before {
   content: attr(data-chapter) ". ";
 }
 
-.slidev-layout h1 {
-  margin-bottom: 3rem;
-}
-
-.slidev-layout h1 + p,
-.slidev-layout h1 + h2 {
-  margin-top: 0;
-}
-
+.slidev-layout h1,
 .slidev-layout h2 {
-  margin-bottom: 3rem;
+  margin-bottom: 0 !important;
+  padding-bottom: 3rem !important;
 }

@@ -1,12 +1,30 @@
+---
+layout: center
+class: text-center
+---
+
 # Demos
 
-## CMS
+---
 
-- Content authoring
-  - Create page
-  - Add content
-  - Preview draft
-  - Publish
+## Performance, performance, performance...
+
+- Caching
+- Link-Preloading
+
+---
+
+## CMS: Content authoring
+
+- Create page
+- Add content
+- Preview draft
+- Publish
+
+---
+
+## Other CMS features
+
 - Versioning
 - News (teasers and overviews)
 - Translations & Localized UI
@@ -15,6 +33,11 @@
 - Multi-Tenancy
 - Document locking
 - Page Hierarchy
+
+---
+
+## Even more CSM features
+
 - Custom RTE extensions
   - Soft-Hyphen
   - Non-Breaking space
@@ -25,13 +48,19 @@
   - Event-List filters
   - Zenodo-Document chooser
   - Color-Theme selector
-- Other customizations
-  - "Only allowed once" Blocks
-  - Auto-Slug generation
-  - Form Builder
 
-## Agnostic stuff
+---
+
+## And more...
+
+- "Only allowed once" Blocks
+- Auto-Slug generation
+- Form Builder
+
+---
+
+## Other stuff
+
 - On-Demand PDF generation
-- Caching & Link-Preloading
 - Testing (access, fe-breadcrumb, fe-meta, slug, sitemap, tracking, unique blocks...)
 - Assets Cleanup
