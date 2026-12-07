@@ -3,7 +3,7 @@ layout: center
 class: text-center
 ---
 
-# 7. Facts & Figures
+# Facts & Figures
 
 ---
 

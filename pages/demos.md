@@ -1,4 +1,6 @@
-# 8. Demos
+# Demos
+
+## CMS
 
 - Content authoring
   - Create page
@@ -6,17 +8,13 @@
   - Preview draft
   - Publish
 - Versioning
-- Events (teasers and overviews)
-- Caching
+- News (teasers and overviews)
 - Translations & Localized UI
-- Multi-Tenancy
 - Access control
   - 4 roles: super-admin, tenant-admin, magazine editor, translator
+- Multi-Tenancy
 - Document locking
 - Page Hierarchy
-- Testing
-- Assets Cleanup
-- On-Demand PDF generation
 - Custom RTE extensions
   - Soft-Hyphen
   - Non-Breaking space
@@ -31,3 +29,9 @@
   - "Only allowed once" Blocks
   - Auto-Slug generation
   - Form Builder
+
+## Agnostic stuff
+- On-Demand PDF generation
+- Caching & Link-Preloading
+- Testing (access, fe-breadcrumb, fe-meta, slug, sitemap, tracking, unique blocks...)
+- Assets Cleanup

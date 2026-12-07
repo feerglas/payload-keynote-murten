@@ -1,4 +1,4 @@
-# 6. Other Tools
+# Other Tools
 
 - Resend (email delivery)
 - Gumlet (Image/Video CDN)

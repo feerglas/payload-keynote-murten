@@ -1,4 +1,4 @@
-# 3. Payload CMS
+# Payload CMS
 
 https://payloadcms.com/
 

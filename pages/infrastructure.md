@@ -1,4 +1,4 @@
-# 5. Infrastructure
+# Infrastructure
 
 - Automatic Backup and restore mechanisms (DB and Blob)
 - Envs: Preview, Test, Prod
