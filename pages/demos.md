@@ -28,8 +28,7 @@ class: text-center
 - Versioning
 - News (teasers and overviews)
 - Translations & Localized UI
-- Access control
-  - 4 roles: super-admin, tenant-admin, magazine editor, translator
+- Access control, 4 roles: super-admin, tenant-admin, magazine editor, translator
 - Multi-Tenancy
 - Document locking
 - Page Hierarchy

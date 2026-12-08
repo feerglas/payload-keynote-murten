@@ -1,4 +1,4 @@
-# Implementation
+# Our implementation
 
 - Frontend: statically rendered pages at request time, cached at the Edge
 - One stack, one deployment
