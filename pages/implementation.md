@@ -1,5 +1,7 @@
 # Our implementation
 
+<div class="two-col-list">
+
 - Frontend: Rendered on demand, cached at the edge
 - One stack, one deployment
 - 30 tenants & 4 languages
@@ -12,3 +14,5 @@
 - One-Click Releases, One-Click Rollbacks
 - Sentry for Error-Tracking/-Monitoring
 - Many customizations and custom extensions
+
+</div>

@@ -4,6 +4,8 @@ hide: true
 
 # Other Tools / Services
 
+<div class="two-col-list">
+
 - Resend (email delivery)
 - Gumlet (Image/Video CDN)
 - Brevo (Newsletter-Subscription / Marketing Tool)
@@ -13,3 +15,5 @@ hide: true
 - Vercel (CD, Hosting, Cache, CDN)
 - OVH (DB-Host, S3 for Backup storage)
 - Slack (Notifications)
+
+</div>

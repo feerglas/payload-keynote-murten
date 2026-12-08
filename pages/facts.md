@@ -9,47 +9,40 @@ class: text-center
 
 ## Technical
 
-<div class="grid grid-cols-2 gap-10 text-center mb-12">
-  <div>
-    <div class="text-4xl font-700">112'000</div>
-    <div class="opacity-60">lines of code</div>
+<div class="stat-grid cols-4">
+  <div class="stat">
+    <div class="num">112'000</div>
+    <div class="label">lines of code</div>
   </div>
-  <div>
-    <div class="text-4xl font-700">767</div>
-    <div class="opacity-60">files</div>
+  <div class="stat">
+    <div class="num">767</div>
+    <div class="label">files</div>
   </div>
-</div>
-
-<div class="grid grid-cols-2 gap-10 text-center mb-12">
-  <div>
-    <div class="text-4xl font-700">3'114</div>
-    <div class="opacity-60">FE Tests (1'435 Screenshots)</div>
+  <div class="stat">
+    <div class="num">3'114</div>
+    <div class="label">FE tests</div>
+    <div class="sub">1'435 screenshots</div>
   </div>
-  <div>
-    <div class="text-4xl font-700">495</div>
-    <div class="opacity-60">BE Tests (1'441 Assertions)</div>
+  <div class="stat">
+    <div class="num">495</div>
+    <div class="label">BE tests</div>
+    <div class="sub">1'441 assertions</div>
   </div>
-</div>
-
-<div class="grid grid-cols-2 gap-10 text-center mb-12">
-  <div>
-    <div class="text-4xl font-700">110</div>
-    <div class="opacity-60">Releases in the last 20 months</div>
+  <div class="stat">
+    <div class="num">110</div>
+    <div class="label">releases in the last 20 months</div>
   </div>
-  <div>
-    <div class="text-4xl font-700">800</div>
-    <div class="opacity-60">Commits</div>
+  <div class="stat">
+    <div class="num">800</div>
+    <div class="label">commits</div>
   </div>
-</div>
-
-<div class="grid grid-cols-2 gap-10 text-center">
-  <div>
-    <div class="text-4xl font-700">469</div>
-    <div class="opacity-60">Pull Requests</div>
+  <div class="stat">
+    <div class="num">469</div>
+    <div class="label">pull requests</div>
   </div>
-  <div>
-    <div class="text-4xl font-700">76</div>
-    <div class="opacity-60">Frontend components</div>
+  <div class="stat">
+    <div class="num">76</div>
+    <div class="label">frontend components</div>
   </div>
 </div>
 
@@ -57,41 +50,37 @@ class: text-center
 
 ## Content
 
-<div class="grid grid-cols-1 gap-10 text-center mb-12">
-  <div>
-    <div class="text-4xl font-700">30</div>
-    <div class="opacity-60">tenants</div>
+<div class="stat-grid cols-3">
+  <div class="stat">
+    <div class="num">30</div>
+    <div class="label">tenants</div>
+  </div>
+  <div class="stat">
+    <div class="num">2'848</div>
+    <div class="label">published pages</div>
+    <div class="sub">DE 1'521 · FR 632 · EN 490 · IT 205</div>
+  </div>
+  <div class="stat">
+    <div class="num">900'000</div>
+    <div class="label">words in rich-text</div>
   </div>
 </div>
 
-<div class="grid grid-cols-3 gap-10 text-center mb-12">
-  <div>
-    <div class="text-4xl font-700">2'848</div>
-    <div class="opacity-60">published pages (DE: 1'521, FR: 632, EN: 490, IT: 205)</div>
+<div class="stat-grid cols-4">
+  <div class="stat">
+    <div class="num">3'079</div>
+    <div class="label">content blocks</div>
   </div>
-  <div>
-    <div class="text-4xl font-700">900'000</div>
-    <div class="opacity-60">words in rich-text</div>
+  <div class="stat">
+    <div class="num">2'137</div>
+    <div class="label">assets</div>
   </div>
-  <div>
-    <div class="text-4xl font-700">3'079</div>
-    <div class="opacity-60">content blocks</div>
+  <div class="stat">
+    <div class="num">67</div>
+    <div class="label">editors</div>
   </div>
-</div>
-
-<div class="grid grid-cols-3 gap-10 text-center">
-  <div>
-    <div class="text-4xl font-700">2'137</div>
-    <div class="opacity-60">assets</div>
-  </div>
-  <div>
-    <div class="text-4xl font-700">67</div>
-    <div class="opacity-60">editors</div>
-  </div>
-  <div>
-    <div class="text-4xl font-700">17'138</div>
-    <div class="opacity-60">page versions</div>
+  <div class="stat">
+    <div class="num">17'138</div>
+    <div class="label">page versions</div>
   </div>
 </div>
-
----

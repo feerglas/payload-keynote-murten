@@ -1,5 +1,7 @@
 # Payload CMS
 
+<div class="two-col-list">
+
 - Headless CMS built with Next.js
 - Open source (MIT) & Self-hostable
 - Database adapters (Postgres, MongoDB, SQLite)
@@ -12,3 +14,5 @@
 - Built-in auth, access control and permissions (down to field level)
 - Drafts, versions, autosave, live preview, localization, document-locking
 - Hooks
+
+</div>

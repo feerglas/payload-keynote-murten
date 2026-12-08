@@ -8,6 +8,32 @@
 
 .slidev-layout h1[data-chapter]::before {
   content: attr(data-chapter) ". ";
+  color: var(--slidev-theme-primary);
+}
+
+/* A short accent under titles that have content below them. */
+.slidev-layout:not(.cover-login) h1:not(:last-child) {
+  border-bottom: 2px solid var(--slidev-theme-primary);
+  padding-bottom: 0.55rem;
+}
+
+/* Section slides: the chapter number sits above the title, not across it. */
+.slidev-layout.center h1[data-chapter] {
+  position: relative;
+}
+
+.slidev-layout.center h1[data-chapter]::before {
+  content: attr(data-chapter);
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translate(-50%, -0.2rem);
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--slidev-theme-primary);
+  opacity: 0.9;
+  pointer-events: none;
 }
 
 /*
@@ -29,4 +55,161 @@
 .slidev-layout h1:last-child,
 .slidev-layout h2:last-child {
   margin-bottom: 0 !important;
+}
+
+.two-col-list ul {
+  columns: 2;
+  column-gap: 3rem;
+}
+
+.two-col-list li {
+  break-inside: avoid;
+}
+
+.defs .kicker {
+  margin: 1.15rem 0 .5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--slidev-theme-primary);
+}
+
+.slidev-layout h1 + .defs .kicker {
+  margin-top: 2rem;
+}
+
+.defs blockquote {
+  margin: 0 0 0.35rem;
+}
+
+.stat-grid {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.stat-grid + .stat-grid {
+  margin-top: 0.85rem;
+}
+
+.stat-grid.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.stat-grid.cols-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.stat {
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  padding: 0.8rem 0.75rem 0.7rem;
+  text-align: center;
+}
+
+.stat .num {
+  font-size: 2.05rem;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--slidev-theme-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.stat .label {
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  line-height: 1.3;
+  opacity: 0.72;
+}
+
+.stat .sub {
+  margin-top: 0.15rem;
+  font-size: 0.72rem;
+  line-height: 1.3;
+  opacity: 0.5;
+}
+
+.feature-grid {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.feature-grid.cols-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.feature-grid.cols-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  padding: 0.85rem 1rem;
+  line-height: 1.3;
+}
+
+.feature-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.65rem;
+  background: color-mix(in srgb, var(--slidev-theme-primary) 16%, transparent);
+  color: var(--slidev-theme-primary);
+}
+
+.feature-icon svg {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+.feature-label {
+  font-size: 1.05rem;
+}
+
+.feature-sub {
+  margin-top: 0.15rem;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  opacity: 0.6;
+}
+
+.feature-grid.big .feature {
+  flex-direction: column;
+  justify-content: center;
+  min-height: 8.5rem;
+  text-align: center;
+  gap: 0.8rem;
+  font-size: 1.15rem;
+}
+
+.feature-grid.big .feature-icon {
+  width: 3.3rem;
+  height: 3.3rem;
+}
+
+.feature-grid.big .feature-icon svg {
+  width: 1.85rem;
+  height: 1.85rem;
+}
+
+.feature-groups {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.group-label {
+  margin: 0 0 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--slidev-theme-primary);
 }
