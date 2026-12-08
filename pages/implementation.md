@@ -1,6 +1,6 @@
 # Our implementation
 
-- Frontend: statically rendered pages at request time, cached at the Edge
+- Frontend: Rendered on demand, cached at the edge
 - One stack, one deployment
 - 30 tenants & 4 languages
 - Document versions, restore on demand

@@ -55,25 +55,6 @@ class: text-center
 
 ---
 
-## CMS
-
-<div class="grid grid-cols-3 gap-10 text-center">
-  <div>
-    <div class="text-4xl font-700">34</div>
-    <div class="opacity-60">collections</div>
-  </div>
-  <div>
-    <div class="text-4xl font-700">29</div>
-    <div class="opacity-60">block types</div>
-  </div>
-  <div>
-    <div class="text-4xl font-700">360</div>
-    <div class="opacity-60">field types</div>
-  </div>
-</div>
-
----
-
 ## Content
 
 <div class="grid grid-cols-1 gap-10 text-center mb-12">

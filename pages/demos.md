@@ -35,7 +35,7 @@ class: text-center
 
 ---
 
-## Even more CSM features
+## Even more CMS features
 
 - Custom RTE extensions
   - Soft-Hyphen
