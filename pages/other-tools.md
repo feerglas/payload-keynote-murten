@@ -1,3 +1,7 @@
+---
+hide: true
+---
+
 # Other Tools / Services
 
 - Resend (email delivery)

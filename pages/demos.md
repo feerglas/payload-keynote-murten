@@ -20,14 +20,15 @@ class: text-center
 - Add content
 - Preview draft
 - Publish
+- Content Structure and collections
+- Teaser example: News (teasers and overviews)
 
 ---
 
 ## Other CMS features
 
 - Versioning
-- News (teasers and overviews)
-- Translations & Localized UI
+- Translations
 - Access control, 4 roles: super-admin, tenant-admin, magazine editor, translator
 - Multi-Tenancy
 - Document locking
@@ -35,7 +36,7 @@ class: text-center
 
 ---
 
-## Even more CMS features
+## Custom CMS features
 
 - Custom RTE extensions
   - Soft-Hyphen
@@ -45,7 +46,6 @@ class: text-center
   - Breadcrumb preview
   - Draft/Publish buttons
   - Event-List filters
-  - Zenodo-Document chooser
   - Color-Theme selector
 
 ---
