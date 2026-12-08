@@ -56,10 +56,7 @@ class: text-center
 
 <div class="feature">
   <div class="feature-icon"><ph-newspaper /></div>
-  <div>
-    <div class="feature-label">Teaser example: News</div>
-    <div class="feature-sub">teasers and overviews</div>
-  </div>
+  <div class="feature-label">Teaser example: News</div>
 </div>
 
 </div>
@@ -160,6 +157,11 @@ class: text-center
 <div class="feature">
   <div class="feature-icon"><ph-palette /></div>
   <div class="feature-label">Color-Theme selector</div>
+</div>
+
+<div class="feature">
+  <div class="feature-icon"><ph-share-network /></div>
+  <div class="feature-label">Related content</div>
 </div>
 
 </div>
