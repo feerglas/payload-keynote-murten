@@ -3,10 +3,11 @@
 Frontend and Backend for SAGW & 29 Tenants
 <div class="h-4"></div>
 
-> We: Marius Bleuer & Yves Tscherry aka Vorhall
+> FE & BE: Vorhall (Marius & Yves)
+
 <div class="h-4"></div>
 
-> SAGW: Schweizerische Akademie der Geistes- und Sozialwissenschaften
+> UX: Maji
 <div class="h-4"></div>
 
 - https://www.sagw.ch
